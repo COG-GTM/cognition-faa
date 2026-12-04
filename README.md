@@ -4,7 +4,7 @@ A single-page Next.js site showcasing Devin for FAA application and database mod
 
 ## Run it locally
 
-Needs Node.js 18.18 or newer and npm. There are no environment variables, API keys, backend or database.
+Needs Node.js 18.18+, 19.8+ or 20+ (what the locked Next.js 15 requires) and npm. There are no environment variables, API keys, backend or database.
 
 ```bash
 git clone https://github.com/COG-GTM/cognition-faa.git
