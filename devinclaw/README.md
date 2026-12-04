@@ -4,7 +4,7 @@ This directory contains the FAA-specific overlay for [DevinClaw](https://github.
 
 ## Quick Start
 
-1. **Clone the base framework** (a private repo: you need read access to COG-GTM/devinclaw):
+1. **Clone the base framework** outside this repo's checkout (this repo already has a `devinclaw/` folder, so cloning inside it fails). It is a private repo: you need read access to COG-GTM/devinclaw.
    ```bash
    git clone https://github.com/COG-GTM/devinclaw.git
    cd devinclaw
