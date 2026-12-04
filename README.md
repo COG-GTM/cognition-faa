@@ -15,9 +15,11 @@ npm run dev        # http://localhost:3000
 
 ## Build
 
+Stop `npm run dev` first: the build rewrites the `.next/` folder the dev server serves from.
+
 ```bash
 npm run build          # type-checks, then writes the static site to out/
-npx serve@latest out   # serves out/ on the URL it prints (port 3000 unless the dev server still holds it); any static file server works
+npx serve@latest out   # serves out/ on http://localhost:3000; any static file server works
 ```
 
 `next.config.ts` sets `output: "export"`, so `npm start` (`next start`) does not work; serve `out/` instead.
