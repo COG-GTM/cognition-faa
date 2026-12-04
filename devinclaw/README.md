@@ -4,15 +4,15 @@ This directory contains the FAA-specific overlay for [DevinClaw](https://github.
 
 ## Quick Start
 
-1. **Clone the base framework:**
+1. **Clone the base framework** (a private repo: you need read access to COG-GTM/devinclaw):
    ```bash
    git clone https://github.com/COG-GTM/devinclaw.git
    cd devinclaw
    ```
 
-2. **Copy this overlay into the base framework:**
+2. **Copy this overlay into the base framework** (replace `/path/to/cognition-faa` with your clone of this repo). Copy only the FAA files: copying `devinclaw/*` would overwrite the base framework's `README.md` with this one.
    ```bash
-   cp -r /path/to/cognition-faa-ui/devinclaw/* .
+   cp -r /path/to/cognition-faa/devinclaw/faa-* /path/to/cognition-faa/devinclaw/SKILLS-MAP-FAA.md .
    ```
 
 3. **Configure your environment** per the base framework's setup guide, then layer in the FAA-specific skills and knowledge below.
